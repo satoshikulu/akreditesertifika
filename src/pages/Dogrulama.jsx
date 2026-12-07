@@ -34,6 +34,13 @@ const DEMO_RECORDS = {
     org: 'Akredite Sertifika Kurumu',
     status: 'Geçerli',
   },
+  '26053412102216945681': {
+    no: '26053412102216945681',
+    org: 'Akredite Sertifika Kurumu',
+    status: 'Geçerli',
+    pdf: '/fevziyildiz.pdf',
+    pdfName: 'fevziyildiz.pdf',
+  },
 }
 
 const nowStamp = () =>
