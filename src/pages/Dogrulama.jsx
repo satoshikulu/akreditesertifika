@@ -309,7 +309,7 @@ export default function Dogrulama() {
                     Bilgilerin doğru olduğundan eminseniz bizimle iletişime geçin:
                     <a href="mailto:info@akreditesertifika.com">info@akreditesertifika.com</a>
                     <span>·</span>
-                    <a href="tel:+902125550444">+90 (212) 555 0 444</a>
+                    <a href="tel:+908503076035">0850 307 60 35</a>
                   </div>
                 </div>
               )}
