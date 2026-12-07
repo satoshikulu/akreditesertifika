@@ -102,12 +102,37 @@ export default function FevziYildiz() {
             fontSize: '14.5px',
             color: 'rgba(255,255,255,0.65)',
             lineHeight: 1.65,
-            margin: '0 0 30px',
+            margin: '0 0 18px',
           }}>
             Bu belge kurum kayıtları üzerinden teyit ediliyor.
             <br />
             Lütfen kısa bir süre bekleyiniz.
           </p>
+
+          {/* Belge No */}
+          <div style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '10px',
+            padding: '10px 18px',
+            borderRadius: '100px',
+            background: 'rgba(201,169,97,0.1)',
+            border: '1px solid rgba(201,169,97,0.3)',
+            margin: '0 0 30px',
+          }}>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#c9a961">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v2H8v-2zm0 4h8v2H8v-2z" />
+            </svg>
+            <span style={{
+              fontFamily: 'Inter, sans-serif',
+              fontSize: '13px',
+              color: '#e0c58a',
+              fontWeight: 500,
+              letterSpacing: '0.5px',
+            }}>
+              Belge No: <b>26053412102216945681</b>
+            </span>
+          </div>
 
           {/* Yüklenme çubuğu */}
           <div style={{
@@ -184,6 +209,9 @@ export default function FevziYildiz() {
           </b>
           <span style={{ color: 'rgba(255,255,255,0.55)', fontFamily: 'Inter, sans-serif', fontSize: '12px' }}>
             Akredite Sertifika Kurumu kayıtlarında teyit edilmiştir.
+          </span>
+          <span style={{ color: 'rgba(255,255,255,0.75)', fontFamily: 'Inter, sans-serif', fontSize: '12px', display: 'block', marginTop: '4px' }}>
+            Belge No: <b style={{ color: '#e0c58a', letterSpacing: '0.5px' }}>26053412102216945681</b>
           </span>
         </div>
       </div>
